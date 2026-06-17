@@ -1,0 +1,849 @@
+```html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Guía de campañas Google Ads orientadas a negocio</title>
+  <meta name="description" content="Guía completa sobre campañas Google Ads orientadas a negocio para empresas B2B que quieren captar leads cualificados, optimizar inversión y convertir búsquedas en oportunidades comerciales.">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Roiting">
+
+  <meta property="og:title" content="Guía de campañas Google Ads orientadas a negocio">
+  <meta property="og:description" content="Cómo estructurar campañas Google Ads para empresas B2B con enfoque en leads cualificados, intención comercial, landings específicas y medición conectada con ventas.">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="es_ES">
+
+  <style>
+    :root {
+      --navy: #07172d;
+      --blue-dark: #0d3b66;
+      --blue: #2563eb;
+      --blue-soft: #e0f2fe;
+      --cyan: #38bdf8;
+      --text: #172033;
+      --muted: #526174;
+      --bg: #f4f7fb;
+      --white: #ffffff;
+      --border: #e2e8f0;
+      --shadow: 0 22px 60px rgba(15, 23, 42, 0.10);
+      --radius: 30px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    .hero {
+      position: relative;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at top left, rgba(56, 189, 248, 0.30), transparent 34%),
+        radial-gradient(circle at bottom right, rgba(37, 99, 235, 0.25), transparent 36%),
+        linear-gradient(135deg, #07172d 0%, #0d2f5f 52%, #145ea8 100%);
+      color: var(--white);
+      padding: 88px 24px 78px;
+      border-radius: 0 0 50px 50px;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      width: 520px;
+      height: 520px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.07);
+      right: -190px;
+      top: -190px;
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 2;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      color: #bae6fd;
+      padding: 9px 18px;
+      border-radius: 999px;
+      font-size: 13px;
+      text-transform: uppercase;
+      font-weight: 800;
+      letter-spacing: 1.4px;
+      margin-bottom: 22px;
+    }
+
+    h1 {
+      font-size: clamp(36px, 5vw, 62px);
+      line-height: 1.08;
+      margin: 0 0 24px;
+      max-width: 960px;
+      font-weight: 900;
+      letter-spacing: -1.5px;
+    }
+
+    .hero-text {
+      font-size: 20px;
+      color: #e8f1fb;
+      max-width: 860px;
+      margin: 0 0 34px;
+    }
+
+    .hero-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 32px;
+    }
+
+    .hero-badges span {
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      color: var(--white);
+      padding: 10px 17px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .main {
+      max-width: 1120px;
+      margin: -38px auto 0;
+      padding: 0 24px 80px;
+      position: relative;
+      z-index: 3;
+    }
+
+    .intro {
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 40px;
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border);
+    }
+
+    .intro p {
+      font-size: 18px;
+      margin-top: 0;
+      color: #26364d;
+    }
+
+    .intro p:last-child {
+      margin-bottom: 0;
+    }
+
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 20px;
+      margin: 34px 0;
+    }
+
+    .kpi-card {
+      background: var(--white);
+      border-radius: 26px;
+      padding: 28px;
+      box-shadow: 0 16px 42px rgba(15, 23, 42, 0.07);
+      border: 1px solid var(--border);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .kpi-card::before {
+      content: "";
+      position: absolute;
+      height: 5px;
+      left: 0;
+      right: 0;
+      top: 0;
+      background: linear-gradient(90deg, var(--cyan), var(--blue));
+    }
+
+    .kpi-card strong {
+      display: block;
+      font-size: 30px;
+      line-height: 1;
+      color: #0f172a;
+      margin-bottom: 12px;
+    }
+
+    .kpi-card h3 {
+      font-size: 21px;
+      margin: 0 0 10px;
+      color: #0f172a;
+    }
+
+    .kpi-card p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .layout {
+      display: grid;
+      grid-template-columns: 0.82fr 1.18fr;
+      gap: 28px;
+      align-items: start;
+      margin-bottom: 34px;
+    }
+
+    .side-panel {
+      background:
+        radial-gradient(circle at top right, rgba(56, 189, 248, 0.20), transparent 36%),
+        linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+      color: var(--white);
+      border-radius: var(--radius);
+      padding: 34px;
+      box-shadow: 0 22px 60px rgba(15, 23, 42, 0.18);
+      position: sticky;
+      top: 24px;
+    }
+
+    .side-panel h2 {
+      color: var(--white);
+      font-size: 30px;
+      line-height: 1.2;
+      margin: 0 0 16px;
+    }
+
+    .side-panel p {
+      color: #e6eef8;
+      margin: 0 0 24px;
+    }
+
+    .side-panel ul {
+      padding-left: 20px;
+      margin: 0;
+    }
+
+    .side-panel li {
+      margin-bottom: 12px;
+      color: #ffffff;
+    }
+
+    .article {
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 44px;
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border);
+    }
+
+    .article h2 {
+      color: #0f172a;
+      font-size: clamp(28px, 3vw, 38px);
+      line-height: 1.22;
+      margin: 50px 0 18px;
+      letter-spacing: -0.7px;
+    }
+
+    .article h2:first-child {
+      margin-top: 0;
+    }
+
+    .article h3 {
+      color: #123a68;
+      font-size: 24px;
+      line-height: 1.28;
+      margin: 30px 0 12px;
+    }
+
+    .article p {
+      font-size: 17px;
+      color: #27364a;
+      margin: 0 0 18px;
+    }
+
+    .article ul,
+    .article ol {
+      padding-left: 24px;
+      margin: 18px 0 30px;
+    }
+
+    .article li {
+      font-size: 17px;
+      color: #27364a;
+      margin-bottom: 10px;
+    }
+
+    .highlight {
+      background: linear-gradient(135deg, #eff6ff 0%, #e0f2fe 100%);
+      border: 1px solid #bfdbfe;
+      border-left: 6px solid var(--blue);
+      border-radius: 24px;
+      padding: 26px;
+      margin: 34px 0;
+    }
+
+    .highlight p {
+      margin: 0;
+      color: #10233f;
+      font-size: 18px;
+    }
+
+    .gg-link {
+      color: #075fc2;
+      font-weight: 900;
+      text-decoration: none;
+      border-bottom: 2px solid #075fc2;
+      padding-bottom: 1px;
+    }
+
+    .check-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+      margin: 30px 0 36px;
+    }
+
+    .check {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 22px;
+    }
+
+    .check strong {
+      display: block;
+      color: #0f172a;
+      font-size: 18px;
+      margin-bottom: 8px;
+    }
+
+    .check p {
+      margin: 0;
+      font-size: 16px;
+      color: var(--muted);
+    }
+
+    .steps {
+      counter-reset: step;
+      display: grid;
+      gap: 16px;
+      margin: 30px 0 36px;
+    }
+
+    .step {
+      position: relative;
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 22px 22px 22px 72px;
+    }
+
+    .step::before {
+      counter-increment: step;
+      content: counter(step);
+      position: absolute;
+      left: 22px;
+      top: 22px;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--cyan), var(--blue));
+      color: var(--white);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+    }
+
+    .step h3 {
+      margin-top: 0;
+      font-size: 20px;
+      color: #0f172a;
+    }
+
+    .step p {
+      margin-bottom: 0;
+    }
+
+    .cta {
+      margin-top: 34px;
+      background:
+        radial-gradient(circle at top left, rgba(56, 189, 248, 0.24), transparent 36%),
+        linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+      color: var(--white);
+      border-radius: var(--radius);
+      padding: 44px;
+      text-align: center;
+      box-shadow: 0 22px 60px rgba(15, 23, 42, 0.17);
+    }
+
+    .cta h2 {
+      color: var(--white);
+      font-size: clamp(28px, 3vw, 40px);
+      line-height: 1.2;
+      margin: 0 0 16px;
+    }
+
+    .cta p {
+      color: #e6eef8;
+      font-size: 18px;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    @media (max-width: 860px) {
+      .layout {
+        grid-template-columns: 1fr;
+      }
+
+      .side-panel {
+        position: relative;
+        top: 0;
+      }
+    }
+
+    @media (max-width: 720px) {
+      .hero {
+        padding: 64px 20px 58px;
+        border-radius: 0 0 34px 34px;
+      }
+
+      .main {
+        padding: 0 18px 64px;
+      }
+
+      .intro,
+      .article,
+      .side-panel,
+      .cta {
+        padding: 28px;
+        border-radius: 24px;
+      }
+
+      .step {
+        padding-left: 22px;
+        padding-top: 72px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="hero">
+    <div class="container">
+      <span class="eyebrow">Google Ads B2B · Performance · Captación cualificada</span>
+
+      <h1>Guía de campañas Google Ads orientadas a negocio</h1>
+
+      <p class="hero-text">
+        Una estrategia de Google Ads para empresas B2B no debe centrarse solo en conseguir clics o formularios. El verdadero objetivo es captar búsquedas con intención comercial, filtrar mejor los contactos y convertir la inversión publicitaria en oportunidades reales.
+      </p>
+
+      <div class="hero-badges">
+        <span>Keywords con intención</span>
+        <span>Leads cualificados</span>
+        <span>Landings específicas</span>
+        <span>Medición comercial</span>
+        <span>Optimización continua</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="main">
+
+    <section class="intro">
+      <p>
+        Google Ads es uno de los canales más potentes para captar demanda activa. A diferencia de otros canales donde la empresa impacta al usuario sin que este haya mostrado una necesidad explícita, las campañas de búsqueda permiten aparecer justo cuando alguien está buscando una solución, un proveedor o un servicio concreto.
+      </p>
+
+      <p>
+        En empresas B2B, esa intención tiene un valor enorme. Un responsable de marketing, un director comercial, un gerente o un perfil técnico puede estar comparando proveedores, buscando una solución especializada o intentando resolver un problema que afecta directamente al negocio.
+      </p>
+
+      <p>
+        Sin embargo, la rentabilidad no aparece solo por invertir. Una campaña mal estructurada puede generar clics caros, leads poco cualificados y presupuesto desperdiciado. Por eso, Google Ads necesita una estrategia orientada a negocio, no solo a métricas de plataforma.
+      </p>
+    </section>
+
+    <section class="kpi-grid" aria-label="Pilares de campañas Google Ads B2B">
+      <div class="kpi-card">
+        <strong>01</strong>
+        <h3>Intención comercial</h3>
+        <p>Captar búsquedas que reflejan necesidad real, no tráfico genérico sin valor para ventas.</p>
+      </div>
+
+      <div class="kpi-card">
+        <strong>02</strong>
+        <h3>Estructura clara</h3>
+        <p>Separar campañas por servicio, intención, valor comercial y fase del proceso de decisión.</p>
+      </div>
+
+      <div class="kpi-card">
+        <strong>03</strong>
+        <h3>Conversión cualificada</h3>
+        <p>Diseñar landings y formularios que ayuden a convertir sin perder calidad del lead.</p>
+      </div>
+
+      <div class="kpi-card">
+        <strong>04</strong>
+        <h3>Medición real</h3>
+        <p>Analizar coste por oportunidad, calidad del contacto y feedback del equipo comercial.</p>
+      </div>
+    </section>
+
+    <section class="layout">
+
+      <aside class="side-panel">
+        <h2>Qué debe tener una campaña Google Ads B2B</h2>
+        <p>
+          La rentabilidad no depende solo de activar anuncios. Depende de conectar cada búsqueda con una intención, una landing y una métrica comercial.
+        </p>
+
+        <ul>
+          <li>Keywords con valor comercial.</li>
+          <li>Palabras clave negativas.</li>
+          <li>Anuncios alineados con la búsqueda.</li>
+          <li>Landings específicas por servicio.</li>
+          <li>Formularios que cualifican.</li>
+          <li>Medición conectada con ventas.</li>
+          <li>Optimización basada en oportunidades.</li>
+        </ul>
+      </aside>
+
+      <article class="article">
+
+        <h2>Por qué Google Ads es clave en captación B2B</h2>
+
+        <p>
+          En muchos sectores B2B, los usuarios no toman decisiones impulsivas. Antes de contactar con una empresa, investigan, comparan, consultan internamente y valoran diferentes alternativas. Google Ads permite aparecer en momentos especialmente valiosos de ese recorrido: cuando el usuario ya expresa una necesidad a través de una búsqueda.
+        </p>
+
+        <p>
+          Esta demanda activa convierte a Google Ads en un canal muy útil para empresas que venden servicios profesionales, consultoría, software, soluciones tecnológicas, marketing, productos industriales o servicios de alto valor.
+        </p>
+
+        <p>
+          El reto es evitar que la campaña se limite a comprar tráfico. En B2B, lo importante no es solo el clic. Lo importante es saber si ese clic puede convertirse en un lead cualificado y, después, en una oportunidad comercial.
+        </p>
+
+        <div class="highlight">
+          <p>
+            <strong>Idea clave:</strong> una campaña Google Ads orientada a negocio no busca el mayor volumen posible de formularios, sino contactos con intención, encaje y potencial real de avanzar en ventas.
+          </p>
+        </div>
+
+        <h2>El problema de medir solo el coste por lead</h2>
+
+        <p>
+          El coste por lead es una métrica habitual, pero puede ser incompleta. Una campaña puede generar leads baratos y, aun así, ser poco rentable si esos contactos no tienen presupuesto, no son decisores o no encajan con el servicio.
+        </p>
+
+        <p>
+          En cambio, una campaña con un coste por lead más alto puede ser mucho más interesante si genera contactos de empresas adecuadas, reuniones comerciales o presupuestos de mayor valor.
+        </p>
+
+        <p>
+          Por eso, las campañas B2B deben analizarse con métricas más conectadas con negocio:
+        </p>
+
+        <ul>
+          <li>Coste por lead cualificado.</li>
+          <li>Coste por reunión comercial.</li>
+          <li>Coste por oportunidad.</li>
+          <li>Porcentaje de leads válidos.</li>
+          <li>Calidad del lead por keyword.</li>
+          <li>Calidad por campaña o grupo de anuncios.</li>
+          <li>Conversión por landing.</li>
+          <li>Feedback del equipo de ventas.</li>
+        </ul>
+
+        <h2>Keywords con intención comercial</h2>
+
+        <p>
+          La elección de palabras clave es uno de los puntos más importantes en Google Ads. No todas las búsquedas tienen el mismo valor. Algunas consultas indican curiosidad, otras investigación y otras una intención clara de contratar o solicitar información.
+        </p>
+
+        <p>
+          En campañas B2B, conviene priorizar búsquedas relacionadas con servicios concretos, problemas empresariales, proveedores especializados, soluciones profesionales y necesidades con valor comercial.
+        </p>
+
+        <p>
+          Una buena estrategia debe separar:
+        </p>
+
+        <ul>
+          <li><strong>Keywords informativas:</strong> útiles para fases iniciales o contenidos de apoyo.</li>
+          <li><strong>Keywords comerciales:</strong> relacionadas con servicios, soluciones o proveedores.</li>
+          <li><strong>Keywords transaccionales:</strong> búsquedas con intención clara de contacto.</li>
+          <li><strong>Keywords de marca:</strong> necesarias para proteger demanda propia.</li>
+          <li><strong>Keywords negativas:</strong> fundamentales para evitar tráfico irrelevante.</li>
+        </ul>
+
+        <p>
+          Las palabras clave negativas tienen un papel especialmente importante. Ayudan a reducir clics sin valor, filtrar búsquedas poco relevantes y proteger el presupuesto.
+        </p>
+
+        <h2>Estructura de campañas orientada a negocio</h2>
+
+        <p>
+          Una campaña desordenada dificulta la optimización. Si se mezclan servicios, intenciones y audiencias en la misma estructura, será más difícil saber qué funciona y qué está desperdiciando inversión.
+        </p>
+
+        <p>
+          En empresas B2B, la estructura debería permitir analizar resultados por servicio, intención, valor comercial y fase del embudo. Esto facilita ajustar presupuestos, mensajes y landings con más precisión.
+        </p>
+
+        <div class="check-grid">
+          <div class="check">
+            <strong>Campañas por servicio</strong>
+            <p>Separar líneas de negocio permite controlar mejor presupuesto, anuncios y medición.</p>
+          </div>
+
+          <div class="check">
+            <strong>Grupos por intención</strong>
+            <p>Las búsquedas genéricas, comerciales y transaccionales no deben tratarse igual.</p>
+          </div>
+
+          <div class="check">
+            <strong>Campañas de marca</strong>
+            <p>Ayudan a proteger la demanda propia y controlar el mensaje en búsquedas de marca.</p>
+          </div>
+
+          <div class="check">
+            <strong>Remarketing</strong>
+            <p>Permite recuperar usuarios que ya mostraron interés y necesitan más puntos de contacto.</p>
+          </div>
+        </div>
+
+        <h2>Anuncios alineados con la intención del usuario</h2>
+
+        <p>
+          El anuncio debe responder de forma directa a la búsqueda. Si el usuario está buscando una solución concreta, el mensaje debe conectar con esa necesidad desde el primer impacto.
+        </p>
+
+        <p>
+          En B2B, los anuncios deben evitar promesas demasiado genéricas. Es mejor destacar beneficios concretos, enfoque estratégico, especialización, experiencia, claridad del servicio y relación con resultados comerciales.
+        </p>
+
+        <p>
+          Un buen anuncio debe dejar claro:
+        </p>
+
+        <ul>
+          <li>Qué problema resuelve la empresa.</li>
+          <li>A qué tipo de cliente se dirige.</li>
+          <li>Qué valor diferencial ofrece.</li>
+          <li>Qué acción puede realizar el usuario.</li>
+        </ul>
+
+        <p>
+          La coherencia entre keyword, anuncio y landing es esencial. Si una de esas piezas no encaja, la conversión puede caer y la calidad del lead puede empeorar.
+        </p>
+
+        <h2>Landings específicas para campañas de búsqueda</h2>
+
+        <p>
+          Enviar tráfico de Google Ads a páginas genéricas suele reducir la rentabilidad. Si el anuncio promete una solución concreta, la landing debe desarrollar esa misma solución con claridad.
+        </p>
+
+        <p>
+          Una landing B2B debe explicar qué problema resuelve, a qué tipo de empresa se dirige, qué beneficios aporta, qué diferencia la propuesta y qué paso debe dar el usuario.
+        </p>
+
+        <p>
+          También debe transmitir confianza. En decisiones B2B, el usuario necesita reducir incertidumbre antes de contactar. Por eso, la página debe ser clara, estructurada, específica y fácil de leer.
+        </p>
+
+        <p>
+          Una buena landing no solo convierte más. También filtra mejor. No se trata de recibir cualquier formulario, sino contactos con mayor potencial comercial.
+        </p>
+
+        <h2>Formularios que equilibran conversión y calidad</h2>
+
+        <p>
+          El formulario influye directamente en la cantidad y calidad de leads. Un formulario demasiado simple puede generar volumen, pero también contactos poco útiles. Uno demasiado complejo puede reducir conversiones.
+        </p>
+
+        <p>
+          En campañas B2B, el formulario debe pedir la información suficiente para que el equipo comercial pueda priorizar sin crear demasiada fricción.
+        </p>
+
+        <p>
+          Algunos campos útiles pueden ser:
+        </p>
+
+        <ul>
+          <li>Nombre y apellidos.</li>
+          <li>Email profesional.</li>
+          <li>Teléfono.</li>
+          <li>Empresa.</li>
+          <li>Cargo.</li>
+          <li>Servicio de interés.</li>
+          <li>Necesidad principal.</li>
+          <li>Tamaño de empresa.</li>
+          <li>Presupuesto aproximado, si tiene sentido.</li>
+        </ul>
+
+        <p>
+          La clave está en adaptar el formulario al valor de la oportunidad. En servicios de alto ticket, puede ser preferible recibir menos leads, pero más cualificados.
+        </p>
+
+        <h2>Medición conectada con ventas</h2>
+
+        <p>
+          Para saber si una campaña funciona, hay que analizar qué ocurre después del formulario. Una conversión inicial no siempre equivale a una oportunidad real.
+        </p>
+
+        <p>
+          Lo ideal es conectar Google Ads con CRM o, al menos, crear un sistema de seguimiento donde ventas indique qué leads son válidos, cuáles pasan a reunión y cuáles se convierten en oportunidades.
+        </p>
+
+        <p>
+          Esta información permite optimizar con datos reales. Sin feedback comercial, la campaña puede estar generando conversiones que parecen buenas en la plataforma, pero que no tienen valor para el negocio.
+        </p>
+
+        <h2>Remarketing para ciclos de decisión largos</h2>
+
+        <p>
+          En B2B, muchas decisiones no se toman en una sola visita. Un usuario puede hacer clic en un anuncio, revisar la web, comparar proveedores y volver días o semanas después.
+        </p>
+
+        <p>
+          Las campañas de remarketing permiten volver a impactar a usuarios que ya mostraron interés. Pueden servir para reforzar confianza, presentar contenidos útiles, resolver objeciones o recordar la propuesta de valor.
+        </p>
+
+        <p>
+          Este tipo de campañas ayuda a mantener la marca presente durante el proceso de decisión y puede mejorar el rendimiento global de la inversión.
+        </p>
+
+        <h2>Optimización continua basada en oportunidades</h2>
+
+        <p>
+          Google Ads no debe gestionarse como una configuración estática. Las campañas generan datos constantemente y esos datos deben utilizarse para mejorar decisiones.
+        </p>
+
+        <p>
+          La optimización debe revisar:
+        </p>
+
+        <ul>
+          <li>Qué términos de búsqueda generan clics sin valor.</li>
+          <li>Qué keywords atraen leads válidos.</li>
+          <li>Qué anuncios generan contactos de mayor calidad.</li>
+          <li>Qué landings convierten mejor.</li>
+          <li>Qué campañas tienen mejor coste por oportunidad.</li>
+          <li>Qué presupuesto debe escalarse o reducirse.</li>
+        </ul>
+
+        <p>
+          El objetivo no es optimizar solo hacia conversiones iniciales. El objetivo es optimizar hacia oportunidades comerciales.
+        </p>
+
+        <h2>Cómo construir una campaña Google Ads B2B paso a paso</h2>
+
+        <div class="steps">
+          <div class="step">
+            <h3>Definir el objetivo comercial</h3>
+            <p>Antes de activar campañas, hay que saber qué servicio se quiere potenciar, qué tipo de cliente se busca y qué se considera un lead cualificado.</p>
+          </div>
+
+          <div class="step">
+            <h3>Investigar keywords por intención</h3>
+            <p>Separar búsquedas informativas, comerciales, transaccionales y de marca permite adaptar mejor campañas, anuncios y landings.</p>
+          </div>
+
+          <div class="step">
+            <h3>Diseñar una estructura clara</h3>
+            <p>La organización por servicios, intención y valor comercial facilita la medición y la optimización de presupuesto.</p>
+          </div>
+
+          <div class="step">
+            <h3>Crear landings específicas</h3>
+            <p>Cada campaña importante debería llevar a una página alineada con la búsqueda, el anuncio y la necesidad del usuario.</p>
+          </div>
+
+          <div class="step">
+            <h3>Medir calidad, no solo formularios</h3>
+            <p>El seguimiento debe incluir leads válidos, reuniones, oportunidades y feedback comercial para optimizar con criterio real.</p>
+          </div>
+        </div>
+
+        <h2>El papel de una estrategia especializada</h2>
+
+        <p>
+          Una estrategia de <a class="gg-link" href="https://www.roiting.com/google-ads/">campañas Google Ads para empresas</a> debe unir investigación de keywords, estructura de campañas, anuncios, landings, medición, CRM y ventas para que la inversión se transforme en oportunidades reales.
+        </p>
+
+        <p>
+          Este enfoque es especialmente importante en proyectos B2B, donde el objetivo no es captar cualquier visita, sino usuarios con intención, necesidad y potencial de convertirse en clientes.
+        </p>
+
+        <h2>Errores frecuentes en campañas Google Ads B2B</h2>
+
+        <p>
+          Algunos errores habituales reducen la rentabilidad de las campañas y generan desperdicio de presupuesto.
+        </p>
+
+        <div class="check-grid">
+          <div class="check">
+            <strong>Keywords demasiado genéricas</strong>
+            <p>Pueden atraer tráfico con poca intención comercial y bajo potencial de conversión.</p>
+          </div>
+
+          <div class="check">
+            <strong>Falta de negativas</strong>
+            <p>Sin términos negativos, la campaña puede pagar por búsquedas irrelevantes.</p>
+          </div>
+
+          <div class="check">
+            <strong>Landings genéricas</strong>
+            <p>Una página no alineada con la búsqueda reduce conversión y calidad del lead.</p>
+          </div>
+
+          <div class="check">
+            <strong>Medición superficial</strong>
+            <p>El CPL no basta si no se analiza la calidad del contacto y su avance comercial.</p>
+          </div>
+        </div>
+
+        <h2>Conclusión</h2>
+
+        <p>
+          Google Ads puede ser un canal muy potente para empresas B2B, pero solo cuando se trabaja con una visión orientada a negocio. No basta con activar campañas, comprar tráfico o conseguir formularios.
+        </p>
+
+        <p>
+          La rentabilidad aparece cuando las búsquedas tienen intención, los anuncios responden con claridad, las landings convierten, los formularios cualifican y la medición permite saber qué campañas generan oportunidades reales.
+        </p>
+
+        <p>
+          En captación B2B, el objetivo no es pagar por clics. El objetivo es invertir en búsquedas capaces de convertirse en contactos cualificados, reuniones y crecimiento comercial.
+        </p>
+
+      </article>
+
+    </section>
+
+    <section class="cta">
+      <h2>Google Ads orientado a negocio real</h2>
+      <p>
+        Las campañas de búsqueda alcanzan su verdadero potencial cuando dejan de medirse solo por clics y empiezan a conectarse con leads cualificados, oportunidades comerciales y ventas.
+      </p>
+    </section>
+
+  </main>
+
+</body>
+</html>
+```
